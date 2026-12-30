@@ -13,7 +13,7 @@ function App() {
   const [progress, setProgress] = useState(0)
   
   const pageSize = 9;
-  const apiKey = "ca9024dd506341cf991327bb4451cd1f"
+  const apiKey = process.env.REACT_APP_NEWS_API_KEY;
 
   return (
     <Router>
